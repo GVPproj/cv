@@ -1,0 +1,242 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+\usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+% \usepackage{inconsolata}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 }
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-3pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+
+
+% \begin{flushleft}
+% 	\textbf{\Huge \scshape Graham Van Pelt} \\ \vspace{1pt}
+% 	\small  \href{mailto:grahamvanpelt@gmail.com}{\underline{grahamvanpelt@gmail.com}} $|$ 
+% 	\href{https://grahamvanpelt.dev/}{\underline{grahamvapelt.dev}} $|$
+% 	\href{https://github.com/GVPproj}{\underline{github.com/GVPproj}}
+% \end{flushleft}
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+	\textbf{\href{https://grahamvanpelt.dev/}{\Large Graham Van Pelt}} & Email: \href{mailto:grahamvanpelt@gmail.com}{grahamvanpelt@gmail.com}\\
+	\href{https://grahamvanpelt.dev/}{grahamvapelt.dev} $\vert$  \href{https://github.com/GVPproj}{{github.com/GVPproj}} & Mobile: \href{tel:+15148937222}{+1-514-893-7222} \\
+\end{tabular*}
+
+
+
+
+
+
+%-----------EXPERIENCE-----------
+\section{Work Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{DevOps and Full Stack Engineer}{October 2025 -- January 2026}
+{Eternal Family $\vert$ Streaming service}{}
+\resumeItemListStart
+\resumeItem{Architected a serverless streaming platform on AWS using CDK/CloudFormation, orchestrating CloudFront, MediaTailor, Lambda, Fargate, and S3 with per-service GitHub Actions CI/CD}
+\resumeItem{Developed a TypeScript Lambda scheduler managing 10 live channels on MediaTailor with no-repeat randomization, schedule reconciliation, rate limiting, and VOD garbage collection}
+\resumeItem{Integrated Google Sheets as an operator control plane using Apps Script with HMAC-signed webhooks to API Gateway, enabling real-time channel management without a custom UI}
+\resumeItemListEnd
+
+\resumeSubheading
+{Fullstack Software Engineer }{July 2023 -- October 2025}
+{Tipbox.io $\vert$ Collaboration platform for Film and TV industries }{}
+\resumeItemListStart
+\resumeItem{Built a task management and workflow system for real-time collaboration, including task assignment, approval workflows, comment threads with attachments, and user mentioning}
+\resumeItem{Developed an organization admin panel with role-based permissions (ABAC), invitation management, org switching, and granular access controls for enterprise-level user management}
+\resumeItem{Implemented the frontend of an AI-powered search system using AWS Bedrock with automated content tagging and PostgreSQL query generation for conversational content discovery}
+\resumeItem{Optimized performance via Redux state refactoring, Vite migration, and re-render reduction, achieving measurable improvements in data-heavy interfaces}
+\resumeItem{Enhanced type safety by replacing loose TypeScript types, implementing strict typing patterns, and establishing type-safe GraphQL codegen, reducing runtime errors}
+\resumeItemListEnd
+
+\resumeSubheading
+{Game Engineer \& Web Developer (part time)}{ Feb 2023 -- Present}
+{Mythical Voltage Games $\vert$ Releasing indie game 'Gap Year' in 2025}{}
+\resumeItemListStart
+\resumeItem{Developed audio control scripts in C\texttt{\#} for the Unity Engine, resulting in vibrant 3D audio environments}
+\resumeItem{Created and maintained web presence including company site design, emails and marketing materials}
+\resumeItemListEnd
+
+
+\resumeSubheading
+{Recording Artist  \& Musician}{2005 -- 2023}
+{15 Records released with companies in Japan, the UK, Canada and the US}{}
+\resumeItemListStart
+
+\resumeItem{Two decades as a bandleader with tours of the UK, continental Europe, North America, Iceland and Japan}
+\resumeItem{Broadcast to live audiences on the Tonight Show, Late Show, Japanese TV and the BBC}
+
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+
+
+
+%-----------PROJECTS-----------
+
+
+\section{Projects}
+\resumeSubHeadingListStart
+
+
+\resumeProjectHeading
+{\textbf{Developer's Portfolio Site} $|$ \emph{Remix, React, Tailwind CSS, Framer-Motion, SQLite}}{\href{https://grahamvanpelt.dev/}{\underline{grahamvanpelt.dev}}}
+
+\resumeItemListStart
+\resumeItem{Created an animation-rich tech blog and portfolio site with a Pocketbase backend}
+\resumeItemListEnd
+
+
+\resumeProjectHeading
+{\textbf{Biolink} $|$ \emph{React, CSS, Radix}}{\href{https://links.grahamvanpelt.com}{\underline{links.grahamvanpelt.com}}}
+\resumeItemListStart
+\resumeItem{Built a 'Linktree'-style web-application with animated UI to provide easy navigation for music fans}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Music Festival Site} $|$ \emph{Astro, React, TypeScript, Tailwind CSS, Sanity CMS}}{\href{https://groundwaves.live}{\underline{groundwaves.live}}}
+\resumeItemListStart
+\resumeItem{Developed a CMS-powered music festival site with a streamlined editing interface for non-technical clients}
+\resumeItemListEnd
+
+
+
+% \resumeProjectHeading
+% {\textbf{Artist's Portfolio Site} $|$ \emph{NextJS, React, Wordpress, GraphQL}}{\href{https://sophiaburke.ca/}{\underline{sophiaburke.ca}}}
+% \resumeItemListStart
+% \resumeItem{Delivered a NextJS frontend for Wordpress with optimized image galleries for hosting large collections}
+% \resumeItemListEnd
+
+
+
+% \resumeProjectHeading
+% {\textbf{BnB Marketing Site} $|$ \emph{Gatsby, React, Styled Components}}{\href{https://github.com/GVPproj/bloom-bnb-gatsby}{\underline{github.com/GVPproj/bloom-bnb-gatsby}}}
+% \resumeItemListStart
+% \resumeItem{Deployed a custom marketing site with image optimization, responsiveness, and thoughtful design in tune with the client's aesthetic sensibility}
+% \resumeItemListEnd
+
+
+\resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+	\small
+	\item{
+	      \textbf{Languages}: TypeScript, CSS, HTML, C\texttt{\#} \\
+	      \textbf{Web Technologies}: React, Redux, PostgreSQL, GraphQL, AWS, GitHub Actions, Playwright, Tailwind CSS, NextJS, Remix, Prisma \\
+	      \textbf{Game Technologies}: Unity Engine, FMOD Middleware \\
+	      }
+\end{itemize}
+
+
+
+
+
+
+
+%-------------------------------------------
+\end{document}
