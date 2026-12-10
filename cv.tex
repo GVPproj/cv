@@ -87,18 +87,18 @@
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
+      \small#1 & \small#2 \\
+    \end{tabular*}
 }
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}, itemsep=4pt, parsep=0pt, topsep=2pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt, parsep=0pt, topsep=3pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -116,8 +116,8 @@
 % 	\href{https://github.com/GVPproj}{\underline{github.com/GVPproj}}
 % \end{flushleft}
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-	\textbf{\href{https://grahamvanpelt.dev/}{\Large Graham Van Pelt}} & Email: \href{mailto:grahamvanpelt@gmail.com}{grahamvanpelt@gmail.com}\\
-	\href{https://grahamvanpelt.dev/}{grahamvapelt.dev} $\vert$  \href{https://github.com/GVPproj}{{github.com/GVPproj}} & Mobile: \href{tel:+15148937222}{+1-514-893-7222} \\
+	\textbf{\href{https://gvp.fyi/}{\Large Graham Van Pelt}} & Email: \href{mailto:grahamvanpelt@gmail.com}{grahamvanpelt@gmail.com}\\
+	\href{https://gvp.fyi/}{gvp.fyi} $\vert$  \href{https://github.com/GVPproj}{{github.com/GVPproj}} & Mobile: \href{tel:+15148937222}{+1-514-893-7222} \\
 \end{tabular*}
 
 
@@ -135,7 +135,8 @@
 \resumeItemListStart
 \resumeItem{Built a task management and workflow system for real-time collaboration, including task assignment, approval workflows, comment threads with attachments, and user mentioning}
 \resumeItem{Developed an organization admin panel with role-based permissions (ABAC), invitation management, org switching, and granular access controls for enterprise-level user management}
-\resumeItem{Implemented the frontend of an AI-powered search system using AWS Bedrock with automated content tagging and PostgreSQL query generation for conversational content discovery}
+\resumeItem{Integrated Claude Haiku on Amazon Bedrock into the PDF upload pipeline to read and tag production documents, and built the search interface for finding them with natural-language queries}
+\resumeItem{Built Distributions so production teams can send documents to crew and guests, track acknowledgments for each required document, and revoke access without changing project membership}
 \resumeItem{Engineered an AI chatbot assistant with conversation lifecycle management,
   implementing sliding window context with pinned tool results to optimize LLM performance and
    cost over extended sessions}
@@ -153,23 +154,13 @@
 \resumeItemListEnd
 
 \resumeSubheading
-{Game Engineer \& Web Developer (part time)}{ Feb 2023 -- Present}
+{Game Engineer \& Web Developer}{Feb 2023 -- 2025}
 {Mythical Voltage Games $\vert$ Releasing indie game 'Gap Year' in 2025}{}
 \resumeItemListStart
 \resumeItem{Developed audio control scripts in C\texttt{\#} for the Unity Engine, resulting in vibrant 3D audio environments}
 \resumeItem{Created and maintained web presence including company site design, emails and marketing materials}
 \resumeItemListEnd
 
-
-\resumeSubheading
-{Recording Artist  \& Musician}{2005 -- 2023}
-{15 Records released with companies in Japan, the UK, Canada and the US}{}
-\resumeItemListStart
-
-\resumeItem{Two decades as a bandleader with tours of the UK, continental Europe, North America, Iceland and Japan}
-\resumeItem{Broadcast to live audiences on the Tonight Show, Late Show, Japanese TV and the BBC}
-
-\resumeItemListEnd
 \resumeSubHeadingListEnd
 
 
@@ -181,27 +172,31 @@
 \section{Projects}
 \resumeSubHeadingListStart
 
+\resumeProjectHeading
+{\textbf{unbusy.day} $|$ \emph{Go, templ, SQLite}}{\href{https://unbusy.day/}{\underline{unbusy.day}}}
+\resumeItemListStart
+\resumeItem{Built a daily planner with drag-to-reschedule time blocks, habit tracking, and a notepad}
+\resumeItemListEnd
 
 \resumeProjectHeading
-{\textbf{Developer's Portfolio Site} $|$ \emph{Remix, React, Tailwind CSS, Framer-Motion, SQLite}}{\href{https://grahamvanpelt.dev/}{\underline{grahamvanpelt.dev}}}
-
+{\textbf{A Friendly Wave} $|$ \emph{Astro, Cloudflare Workers}}{\href{https://afriendlywave.com/}{\underline{afriendlywave.com}}}
 \resumeItemListStart
-\resumeItem{Created an animation-rich tech blog and portfolio site with a Pocketbase backend}
+\resumeItem{Built a site for a Salt Spring listening space that publishes new Mixcloud shows automatically and teaches DJ basics through an illustrated guide}
 \resumeItemListEnd
 
 
 \resumeProjectHeading
-{\textbf{Biolink} $|$ \emph{React, CSS, Radix}}{\href{https://links.grahamvanpelt.com}{\underline{links.grahamvanpelt.com}}}
+{\textbf{Personal Portfolio} $|$ \emph{Astro, TypeScript, MDX}}{\href{https://gvp.fyi/}{\underline{gvp.fyi}}}
 \resumeItemListStart
-\resumeItem{Built a 'Linktree'-style web-application with animated UI to provide easy navigation for music fans}
+\resumeItem{Built a portfolio for software projects, music releases, and radio shows using Astro content collections, alongside a blog and a curated link archive}
 \resumeItemListEnd
+
 
 \resumeProjectHeading
-{\textbf{Music Festival Site} $|$ \emph{Astro, React, TypeScript, Tailwind CSS, Sanity CMS}}{\href{https://groundwaves.live}{\underline{groundwaves.live}}}
+{\textbf{Radio Record} $|$ \emph{Go, FFmpeg}}{\href{https://github.com/GVPproj/radio-record}{\underline{github.com/GVPproj/radio-record}}}
 \resumeItemListStart
-\resumeItem{Developed a CMS-powered music festival site with a streamlined editing interface for non-technical clients}
+\resumeItem{Automated weekly CHIR FM recordings and built a web player for selecting clips on a waveform and downloading them as MP3s}
 \resumeItemListEnd
-
 
 
 % \resumeProjectHeading
@@ -229,7 +224,7 @@
 \begin{itemize}[leftmargin=0.15in, label={}]
 	\small
 	\item{
-	      \textbf{Languages}: TypeScript, CSS, HTML, C\texttt{\#} \\
+	      \textbf{Languages}: TypeScript, Go, CSS, HTML, C\texttt{\#} \\
 	      \textbf{Web Technologies}: React, Redux, PostgreSQL, GraphQL, AWS, GitHub Actions, Playwright, Tailwind CSS, NextJS, Remix, Prisma \\
 	      \textbf{Game Technologies}: Unity Engine, FMOD Middleware \\
 	      }
